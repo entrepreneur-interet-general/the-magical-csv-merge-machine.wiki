@@ -1,6 +1,11 @@
-Wiki !
+# Wiki !
 
+## API
 
-[Les types de données reconnus](types)
+## Comment ça marche ?
+
+[Les types de données traités](types)
+Identification automatique de type
+Processus de matching
 
 
