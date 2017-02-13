@@ -14,7 +14,7 @@ Différents types de données sont normalisées et comparées différemment. La 
 * [Date](date)
 * Codes
  * SIREN
- * Code postal
+ * Code postal (inclus CEDEX)
  * Code commune INSEE
 * [Latitude et longitude](latlon)
 * `string` quelconque
