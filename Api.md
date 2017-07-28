@@ -32,8 +32,9 @@ Most operations (infer, transform) are scheduled to a worker. As a result, to ru
 
 ## Perform type inference on a file
 
-```
+
 ### CREATE NEW PROJECT
+```
  <> URL
 /api/new/normalize
 
