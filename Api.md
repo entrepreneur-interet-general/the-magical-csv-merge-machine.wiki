@@ -43,8 +43,9 @@ Most operations (infer, transform) are scheduled to a worker. As a result, to ru
 
  <> RESPONSE:
  {'error': False, 'project_id': '243e50763b5532d7e6bb1738da91a9db'}
-
+```
 ### Upload CSV file to project
+```
  <> URL
  /api/normalize/upload/243e50763b5532d7e6bb1738da91a9db
 
@@ -60,8 +61,9 @@ Most operations (infer, transform) are scheduled to a worker. As a result, to ru
               'nrows': 1414,
               'og_file_name': 'source.csv',
               'sep': ','}}
-
+```
 ### Schedule type inference job
+```
  <> URL
  /api/schedule/infer_types/24e3a6fbcbb403e6d3d3b6e473e31794/
 
@@ -71,8 +73,9 @@ Most operations (infer, transform) are scheduled to a worker. As a result, to ru
  <> RESPONSE:
  {'job_id': '24e3a6fbcbb403e6d3d3b6e473e31794_infer_types',
  'job_result_api_url': '/queue/result/24e3a6fbcbb403e6d3d3b6e473e31794_infer_types'}
-
+```
 ### Check job status
+```
  <> URL
  /queue/result/21fc428ae20ca4156649ee6777096bec_infer_types
 
