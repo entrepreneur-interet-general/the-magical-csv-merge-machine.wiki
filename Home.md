@@ -23,3 +23,4 @@ Disponible ici:
 - add example files
 - autodoc flask ?
 - iterate on source then ref for blocking
+- check this for cover. https://github.com/dedupeio/dedupe/blob/master/dedupe/training.py#L55
