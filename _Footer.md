@@ -1,1 +1,1 @@
-[Home]()
+[Home](https://github.com/eig-2017/the-magical-csv-merge-machine/wiki/)
