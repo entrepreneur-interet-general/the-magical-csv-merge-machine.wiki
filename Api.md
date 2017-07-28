@@ -15,6 +15,8 @@ Data is stored and transformed in "projects". There are two types of projects:
      - **Infer column types**: assign a label to the columns
      - **Recode types**: normalize column values according to the given types
      - **Dedupe**: Detect duplicate rows in the file. (NB: requires some labelled data that can be generated in the interface)
+     - **Concatenate with initial file**: join results of transformation with the original file.
+     - **Download file**
 
 
 - **Link**: Aligns a "source" (dirty) file with a "referential" (clean). **Link projects take as input two Normalization projects** (one as "source", one as "referential"):
