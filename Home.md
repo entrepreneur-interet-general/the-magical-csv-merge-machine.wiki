@@ -2,12 +2,8 @@
 
 ## API
 
-## Comment ça marche ?
+[Documentation](api)
 
-* Les types de données traités
-* Identification automatique de type
-* Normalisation des champs
-* Comparaison des valeurs
-* Processus de matching
+## Interface web
 
-
+Disponible ici: 
